@@ -1,0 +1,30 @@
+[project]
+name = "opticast"
+version = "0.1.0"
+description = "Encrypt a file into a video that survives HDMI capture-card recording"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=43",
+    "numpy>=2",
+    "opencv-python-headless>=4.10",
+    "pillow>=11",
+    "qrcode>=8",
+    "reedsolo>=1.7",
+]
+
+[project.scripts]
+opticast = "opticast.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["opticast"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
