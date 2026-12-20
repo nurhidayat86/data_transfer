@@ -1,0 +1,8 @@
+# Python 3.12+
+# Runtime dependencies (see pyproject.toml). Install the package with: pip install -e .
+cryptography>=43
+numpy>=2
+opencv-python-headless>=4.10
+pillow>=11
+qrcode>=8
+reedsolo>=1.7
